@@ -7,6 +7,6 @@ class Studentmanagement(models.Model) :
         MinValueValidator(1),
         MaxValueValidator(30)
     ])
-    department = models.TextField()
+    department = models.TextField(null=True,default=None)
     gmail = models.EmailField()
     
